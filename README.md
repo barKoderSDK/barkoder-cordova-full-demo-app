@@ -67,6 +67,10 @@ Need help with integration or testing?
 - Technical support: [support@barkoder.com](mailto:support@barkoder.com)
 - Sales and licensing: [sales@barkoder.com](mailto:sales@barkoder.com)
 
+## License key
+
+The app reads the key from `VITE_BARKODER_LICENSE_KEY`: copy `.env.example` to `.env` and put your key there (a [free trial key](https://barkoder.com/trial) runs 30 days on up to 25 devices). `.env` is not committed, and the value is built into the app, so rebuild after changing it.
+
 ## License
 
-See the `LICENSE` file in this repository for the terms applicable to the repository contents. Use of the barKoder SDK itself is subject to the applicable barKoder license agreement.
+This app's code is under the MIT license (see the `LICENSE` file). Use of the barKoder SDK itself is subject to the applicable barKoder license agreement.
