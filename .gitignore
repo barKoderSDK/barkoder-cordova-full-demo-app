@@ -24,7 +24,9 @@ node_modules/
 /plugins/
 /platforms/
 
-.env.example
 .env
 build.json
 release-key.jks
+
+# Built by npm run build (the cordova:* scripts build first)
+/www/
